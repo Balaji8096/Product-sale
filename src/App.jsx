@@ -26,7 +26,7 @@ function App() {
 
   return (
     <BrowserRouter>
-      <Navbar className="bg-dark w-100 fixed-top" expand="lg" variant="dark" style={{ zIndex: 1000 }}>
+      <Navbar className="bg-dark w-100 fixed-top " expand="lg" variant="dark" style={{ zIndex: 1000 }} >
         <Container>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav" className="justify-content-between">

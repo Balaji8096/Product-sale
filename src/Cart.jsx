@@ -40,13 +40,13 @@ function Cart() {
 
     const handleCouponPercentage = () => {
         switch (couponCode.toUpperCase()) {
-            case 'SHEKHAR10':
+            case 'BALAJI10':
                 setCouponCodeDiscountPercentage(10);
                 break;
-            case 'SHEKHAR20':
+            case 'BALAJI20':
                 setCouponCodeDiscountPercentage(20);
                 break;
-            case 'SHEKHAR30':
+            case 'BALAJI30':
                 setCouponCodeDiscountPercentage(30);
                 break;
             default:

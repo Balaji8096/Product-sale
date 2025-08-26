@@ -9,9 +9,9 @@ const Home = () => {
 
     // Define category data with images
     const categories = [
-        { name: "Vegetables", image: "/Vegetables.jpeg", route: "/Veg" },
-        { name: "Non-Veg", image: "/nonveg.jpeg", route: "/nonVeg" },
-        { name: "Milk Products", image: "/milk.jpeg", route: "/milk" }
+        { name: "Vegetables", image: "/vegetables-pictures.jpg", route: "/Veg" },
+        { name: "Non-Veg", image: "/non-veg-food.jpeg", route: "/nonVeg" },
+        { name: "Milk Products", image: "/milkProducts.jpg", route: "/milk" }
     ];
 
     const handleNavigate = (route) => {

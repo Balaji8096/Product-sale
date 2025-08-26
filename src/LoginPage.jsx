@@ -12,7 +12,7 @@ function LoginPage() {
   let navigate = useNavigate();
 
   let loginCheck = () => {
-    if (username.current.value === "Shekhar" && password.current.value === "Shekhar@123") {
+    if (username.current.value === "Balaji" && password.current.value === "balaji@123") {
       dispatch(login(username.current.value));
       navigate("/Home");
     } else {
